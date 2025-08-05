@@ -1,0 +1,99 @@
+// styles/Pricing.scss
+
+.pricing-card {
+  display: flex;
+  padding: 24px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  flex: 1 0 0;
+  border-radius: 16px;
+  border: 1px solid var(--gray-200, #e5e7eb);
+  background: #fff;
+  transition: all 0.5s;
+  width: 100%;
+
+  position: relative;
+
+  &.recommended {
+    transform: scale(1.03) translateY(-10px);
+    border: 1.5px solid #0048ad;
+    box-shadow: 0 64px 60.3px 0 rgba(170, 105, 255, 0.25);
+  }
+
+  &__tag {
+    padding: 6px 10px;
+    background-color: #111827;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+
+    position: absolute;
+    right: 10px;
+    top: 10px;
+
+    border-radius: 8px;
+
+    color: #f9fafb;
+
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 150%; /* 18.437px */
+  }
+
+  &__tagline {
+    color: rgba(68, 69, 78, 0.7);
+    margin-bottom: 11px;
+  }
+
+  &__price {
+    color: var(--gray-800, #1f2937);
+    font-family: var(--font-haffer);
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 150%; /* 60px */
+  }
+
+  &__month {
+    color: rgba(68, 69, 78, 0.7);
+    margin-bottom: 11px;
+  }
+
+  &__button {
+    align-self: stretch;
+    border: 2px solid #e5e7eb;
+    box-shadow: unset;
+    margin-bottom: 19px;
+  }
+
+  &__features-h {
+    font-weight: 500 !important;
+
+    margin-block: 19px;
+  }
+
+  &__features {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    // align-items: center;
+
+    &__feature {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      & > .icon {
+        width: 20px;
+        height: 20px;
+        opacity: 0.7;
+      }
+
+      & > span {
+        opacity: 0.7;
+      }
+    }
+  }
+}

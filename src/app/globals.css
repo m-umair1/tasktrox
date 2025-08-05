@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+:root {
+  font-family: var(--font-haffer);
+}
+
+body{
+  font-family: var(--font-haffer);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 24px */
+}
+
+.padding{
+  padding-inline: 100px ;
+}
+
+.boxed{
+  margin: 0 auto;
+  max-width: 1400px;
+}
+
+.heading-xxl{
+  color: #000;
+  text-align: center;
+  font-family: var(--font-haffer);
+  font-size: 76px;
+  font-style: normal;
+  font-weight: 500; 
+  line-height: 120%; /* 91.2px */
+  text-transform: capitalize;
+}
+
+.heading-xl{
+  color: #FFF;
+  text-align: center;
+  font-family: var(--font-haffer);
+  font-size: 56px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 120%; /* 67.2px */
+  text-transform: capitalize;
+}
+
+.heading-l{
+  color: #000;
+  font-family: var(--font-haffer);
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 120%; /* 57.6px */
+  text-transform: capitalize;
+}
+
+.heading-m{
+  color: var(--gray-800, #1F2937);
+  font-family: var(--font-haffer);
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 150%; /* 48px */
+}
+
+.heading-s{
+  color: #000;
+  font-family: var(--font-haffer);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 570;
+  line-height: 120%; /* 28.8px */
+  text-transform: capitalize;
+}
+
+.heading-xs{
+  color: #000;
+  font-family: var(--font-haffer);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 570;
+  line-height: normal;
+}
+
+.text-l{
+  color: rgba(68, 69, 78, 0.70);
+  text-align: center;
+  font-family: var(--font-haffer);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 30px */
+}
+
+.text-m{
+  font-family: var(--font-haffer);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 24px */
+}
+
+.text-s{
+  color: #FFF;
+  font-family: var(--font-haffer);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px; /* 157.143% */
+  text-transform: capitalize;
+}
+
+.button-fill{
+
+      display: flex;
+      padding: 10px 24px;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      border-radius: 7px;
+      border: 1px solid #FFF;
+      background: linear-gradient(180deg, #262730 80.19%, rgba(56, 57, 66, 0.70) 100%);
+      box-shadow: 0 3px 0 0 rgba(255, 255, 255, 0.20) inset;
+      color: #FFF;
+      font-family: var(--font-haffer);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 22px; /* 157.143% */
+      text-transform: capitalize;
+      cursor: pointer;
+}
+
+.button-outline{
+  display: flex;
+  padding: 10px 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border-radius: 7px;
+  background: #FFF;
+  box-shadow: 0 -0.5px 1px 0 rgba(0, 0, 0, 0.15), 0 1px 1px 0 rgba(0, 0, 0, 0.30);
+  color: var(--Text-Colors, #262730);
+  font-family: var(--font-haffer);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 22px; /* 157.143% */
+  text-transform: capitalize;
+  cursor: pointer;
+
+}
+
+.hr{
+  height: 1px;
+  background: #E5E7EB;
+  width: 100%;
+}

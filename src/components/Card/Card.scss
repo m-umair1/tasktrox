@@ -1,0 +1,27 @@
+.card{
+    // width: 353px;
+    border-radius: 12px;
+    border: 1px solid var(--gray-200, #E5E7EB);
+
+    &__header{
+        // width: 385px;
+        //  height: 260px;
+        padding: 40px;
+        background: #ECEEF7;
+        padding: 40px 48px;
+        border-radius: 12px 12px 0 0;
+
+    }
+    &__body{
+        
+        padding: 16px;
+        &__heading{
+            margin-bottom: 10px;
+        }
+        &__text{
+
+            color: rgba(68, 69, 78, 0.70);
+            
+        }
+    }
+}

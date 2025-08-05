@@ -1,0 +1,191 @@
+.home {
+  &__header {
+    background: url("/Union.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+  }
+
+  &__hero {
+    // height: 100vh;
+    padding-top: 90px;
+    padding-bottom: 40px;
+    & > .boxed {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    &__content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+
+      &__tagline {
+        display: flex;
+        align-items: center;
+        padding: 6px 12px 6px 8px;
+        gap: 10px;
+        background-color: #f5f5f5;
+        border-radius: 60px;
+        margin-bottom: 12px;
+        color: #090909;
+        font-family: var(--font-haffer);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 150%; /* 24px */
+      }
+      &__heading {
+        margin-bottom: 22px;
+      }
+      &__tagline .tag {
+        color: #fff;
+        font-family: var(--font-haffer);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        border-radius: 24px;
+        background: #090909;
+        padding: 2px 10px;
+      }
+
+      &__text {
+        margin-bottom: 28px;
+      }
+
+      &__cta {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+      }
+    }
+  }
+
+  &__brands {
+    padding-block: 50px;
+
+    & > .boxed {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fff;
+    }
+
+    &__container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+
+    &__container > span {
+      color: #636e7c;
+      font-family: var(--font-haffer);
+      font-size: 22px;
+      font-style: normal;
+      font-weight: 670;
+      line-height: 150%; /* 33px */
+    }
+  }
+
+  &__whyus {
+    padding-block: 120px;
+
+    &__content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 60px;
+
+      &__text {
+        text-align: left;
+      }
+    }
+    &__cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 43px;
+    }
+  }
+
+  &__mockup {
+    padding-block: 120px;
+    background-color: #f9fafb;
+
+    & > .boxed {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 80px;
+    }
+    &__content {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+  }
+
+  &__pricing {
+    padding-block: 120px;
+
+    & > .boxed {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 67px;
+    }
+
+    &__content {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    &__cards {
+      display: flex;
+      justify-content: center;
+      text-align: left;
+      gap: 30px;
+      width: 100%;
+    }
+  }
+
+  &__testimonials {
+    padding-block: 120px;
+    background-color: #f9fafb;
+
+    & > .boxed {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 80px;
+    }
+
+    &__top {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    &__bottom {
+      display: flex;
+      justify-content: center;
+    }
+
+    &__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      max-width: 1200px;
+      width: 100%;
+    }
+  }
+}

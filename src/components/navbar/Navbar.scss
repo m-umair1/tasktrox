@@ -1,0 +1,26 @@
+.navbar {
+  padding-block: 50px;
+
+  & > .boxed {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  &__links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    font-family: var(--font-haffer);
+    cursor: pointer;
+
+
+    &__link{
+      opacity: 0.7;
+      transition: all 0.2s;
+     &:hover{
+      opacity: 1;
+     } 
+    }
+  }
+}
