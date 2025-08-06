@@ -1,0 +1,55 @@
+.footer-main {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+
+  &__upper {
+    padding-block: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 350px;
+    &__left {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      gap: 32px;
+
+      &__h1 {
+        & > span {
+          color: #898989;
+        }
+      }
+    }
+    &__right {
+      &__list {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 80px;
+
+        & > ul {
+          display: flex;
+          flex-direction: column;
+          gap: 24px;
+
+          & > li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            &:first-child {
+              font-weight: bold;
+            }
+            &:not(:first-child) {
+              color: #6b7280;
+            }
+          }
+        }
+      }
+    }
+  }
+  &__lower {
+    padding-bottom: 24px;
+  }
+}

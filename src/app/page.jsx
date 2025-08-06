@@ -16,7 +16,12 @@ import pricingData from "@/components/Pricing/Pricing.js";
 import PricingCard from "@/components/Pricing/Pricing.jsx";
 import TestimonialCard from "@/components/TestimonialCard/TestimonialCard.jsx";
 import testimonials from "@/components/TestimonialCard/testimonials";
-
+import Footer from "@/components/Footer/Footer";
+import {
+  usefulLinks,
+  companyLinks,
+  supportLinks,
+} from "@/components/Footer/links";
 export default function Home() {
   console.log(testimonials);
   return (
@@ -184,6 +189,30 @@ export default function Home() {
           </div>
         </div>
       </section>
+      {/* connect section */}
+      <section className="home__connect padding">
+        <div className="boxed">
+          <div className="home__connect__content">
+            <h1 className="heading-xl">
+              Start Getting Things Done <br /> Visually and Effortlessly
+            </h1>
+            <p className="text-l">
+              Unlock your team’s potential by organizing tasks with Tasktrox —
+              the modern, intuitive to-do app <br /> designed to boost
+              productivity and reduce chaos.
+            </p>
+            <a href="#" className="button-outline">
+              Get Started
+            </a>
+          </div>
+        </div>
+      </section>
+      {/* footer section */}
+      <footer className="home__footer padding">
+        <div className="boxed">
+          <Footer />
+        </div>
+      </footer>
     </main>
   );
 }

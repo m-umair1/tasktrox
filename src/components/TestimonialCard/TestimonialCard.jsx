@@ -4,11 +4,13 @@ import VideoImg from "./khotiImg.png";
 const TestimonialCard = ({ quote, name, role, image, isVideo }) => {
   return (
     <div
-      className={`testimonial-card ${isVideo ? "testimonial-card--video" : ""}`}
+      className={`testimonial-card  ${
+        isVideo ? "testimonial-card--video" : ""
+      }`}
     >
       {isVideo ? (
         <>
-          <div className="testimonial-card__video-header">
+          <div className="testimonial-card__video-header ">
             <Image
               src={image}
               alt={name}
@@ -24,7 +26,7 @@ const TestimonialCard = ({ quote, name, role, image, isVideo }) => {
           <Image
             src={VideoImg}
             alt="video preview"
-            height={521}
+            height={423}
             width={392}
             className="testimonial-card__video-img"
           />
