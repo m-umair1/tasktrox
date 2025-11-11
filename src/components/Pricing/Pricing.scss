@@ -97,3 +97,72 @@
     }
   }
 }
+
+// Responsive styles for Pricing component
+@media (max-width: 1024px) {
+  .pricing-card {
+    padding: 20px;
+
+    &__price {
+      font-size: 36px;
+    }
+
+    &__features {
+      gap: 10px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing-card {
+    padding: 16px;
+
+    &__price {
+      font-size: 32px;
+    }
+
+    &__features {
+      gap: 8px;
+
+      &__feature {
+        gap: 8px;
+
+        & > .icon {
+          width: 18px;
+          height: 18px;
+        }
+
+        & > span {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .pricing-card {
+    padding: 12px;
+
+    &__price {
+      font-size: 28px;
+    }
+
+    &__features {
+      gap: 6px;
+
+      &__feature {
+        gap: 6px;
+
+        & > .icon {
+          width: 16px;
+          height: 16px;
+        }
+
+        & > span {
+          font-size: 13px;
+        }
+      }
+    }
+  }
+}

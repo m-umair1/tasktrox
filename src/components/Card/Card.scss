@@ -1,27 +1,52 @@
-.card{
-    // width: 353px;
-    border-radius: 12px;
-    border: 1px solid var(--gray-200, #E5E7EB);
+.card {
+  // width: 353px;
+  border-radius: 12px;
+  border: 1px solid var(--gray-200, #e5e7eb);
 
-    &__header{
-        // width: 385px;
-        //  height: 260px;
-        padding: 40px;
-        background: #ECEEF7;
-        padding: 40px 48px;
-        border-radius: 12px 12px 0 0;
-
+  &__header {
+    // width: 385px;
+    //  height: 260px;
+    padding: 40px;
+    background: #eceef7;
+    padding: 40px 48px;
+    border-radius: 12px 12px 0 0;
+  }
+  &__body {
+    padding: 16px;
+    &__heading {
+      margin-bottom: 10px;
     }
-    &__body{
-        
-        padding: 16px;
-        &__heading{
-            margin-bottom: 10px;
-        }
-        &__text{
-
-            color: rgba(68, 69, 78, 0.70);
-            
-        }
+    &__text {
+      color: rgba(68, 69, 78, 0.7);
     }
+  }
+}
+
+// Responsive styles for Card component
+@media (max-width: 768px) {
+  .card {
+    &__header {
+      padding: 30px 20px;
+    }
+    &__body {
+      padding: 12px;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    &__header {
+      padding: 20px 15px;
+    }
+    &__body {
+      padding: 10px;
+      &__heading {
+        font-size: 18px;
+      }
+      &__text {
+        font-size: 14px;
+      }
+    }
+  }
 }

@@ -1,4 +1,9 @@
+"use client";
+
 import "./Home.scss";
+import { useEffect } from "react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import HeroImg from "@/assets/hero-img.svg";
 import zentora from "@/assets/24.png";
@@ -22,8 +27,295 @@ import {
   companyLinks,
   supportLinks,
 } from "@/components/Footer/links";
+
 export default function Home() {
   console.log(testimonials);
+
+  useEffect(() => {
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Hero section animations
+    gsap.fromTo(
+      ".home__hero__content__tagline",
+      { opacity: 0, y: 30 },
+      { opacity: 1, y: 0, duration: 0.8, delay: 0.2 }
+    );
+
+    gsap.fromTo(
+      ".home__hero__content__heading",
+      { opacity: 0, y: 30 },
+      { opacity: 1, y: 0, duration: 0.8, delay: 0.4 }
+    );
+
+    gsap.fromTo(
+      ".home__hero__content__text",
+      { opacity: 0, y: 30 },
+      { opacity: 1, y: 0, duration: 0.8, delay: 0.6 }
+    );
+
+    gsap.fromTo(
+      ".home__hero__content__cta",
+      { opacity: 0, y: 30 },
+      { opacity: 1, y: 0, duration: 0.8, delay: 0.8 }
+    );
+
+    // Brands section animation
+    gsap.fromTo(
+      ".home__brands__container",
+      { opacity: 0, y: 20 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.6,
+        stagger: 0.1,
+        scrollTrigger: {
+          trigger: ".home__brands",
+          start: "top 80%",
+          end: "bottom 20%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    // Why us section animations
+    gsap.fromTo(
+      ".home__whyus__content__heading",
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        scrollTrigger: {
+          trigger: ".home__whyus__content",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    gsap.fromTo(
+      ".home__whyus__content__text",
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        delay: 0.2,
+        scrollTrigger: {
+          trigger: ".home__whyus__content",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    gsap.fromTo(
+      ".card",
+      { opacity: 0, y: 50 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        stagger: 0.2,
+        scrollTrigger: {
+          trigger: ".home__whyus__cards",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    // Mockup section animations
+    gsap.fromTo(
+      ".home__mockup__content__heading",
+      { opacity: 0, x: -50 },
+      {
+        opacity: 1,
+        x: 0,
+        duration: 0.8,
+        scrollTrigger: {
+          trigger: ".home__mockup__content",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    gsap.fromTo(
+      ".home__mockup__content p",
+      { opacity: 0, x: -50 },
+      {
+        opacity: 1,
+        x: 0,
+        duration: 0.8,
+        delay: 0.2,
+        scrollTrigger: {
+          trigger: ".home__mockup__content",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    gsap.fromTo(
+      ".home__mockup__img",
+      { opacity: 0, x: 50 },
+      {
+        opacity: 1,
+        x: 0,
+        duration: 0.8,
+        scrollTrigger: {
+          trigger: ".home__mockup__img",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    // Pricing section animations
+    gsap.fromTo(
+      ".home__pricing__content__heading",
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        scrollTrigger: {
+          trigger: ".home__pricing__content",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    gsap.fromTo(
+      ".home__pricing__content p",
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        delay: 0.2,
+        scrollTrigger: {
+          trigger: ".home__pricing__content",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    gsap.fromTo(
+      ".pricing-card",
+      { opacity: 0, y: 50 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        stagger: 0.2,
+        scrollTrigger: {
+          trigger: ".home__pricing__cards",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    // Testimonials section animations
+    gsap.fromTo(
+      ".home__testimonials__top__heading",
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        scrollTrigger: {
+          trigger: ".home__testimonials__top",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    gsap.fromTo(
+      ".home__testimonials__top__text",
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        delay: 0.2,
+        scrollTrigger: {
+          trigger: ".home__testimonials__top",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    gsap.fromTo(
+      ".testimonial-card",
+      { opacity: 0, scale: 0.8 },
+      {
+        opacity: 1,
+        scale: 1,
+        duration: 0.8,
+        stagger: 0.1,
+        scrollTrigger: {
+          trigger: ".home__testimonials__grid",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    // Connect section animations
+    gsap.fromTo(
+      ".home__connect__content h1",
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        scrollTrigger: {
+          trigger: ".home__connect__content",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    gsap.fromTo(
+      ".home__connect__content p",
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        delay: 0.2,
+        scrollTrigger: {
+          trigger: ".home__connect__content",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+
+    gsap.fromTo(
+      ".home__connect__content a",
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        delay: 0.4,
+        scrollTrigger: {
+          trigger: ".home__connect__content",
+          start: "top 80%",
+          toggleActions: "play none none reverse",
+        },
+      }
+    );
+  }, []);
   return (
     <main className="home ">
       {/* hero section */}
@@ -45,7 +337,14 @@ export default function Home() {
                 track progress — all in <br /> a simple, fast, and visual
                 workspace.
               </p>
-              <div className="home__hero__content__cta">
+              <div
+                className="home__hero__content__cta"
+                style={{
+                  display: "flex",
+                  justifyContent: "center",
+                  gap: "10px",
+                }}
+              >
                 <a
                   href="#"
                   className="home__hero__content__cta__fill button-fill"
@@ -60,7 +359,7 @@ export default function Home() {
                 </a>
               </div>
             </div>
-            <Image src={HeroImg} alt="logo-img" className="home__hero__img" />
+            {/* <Image src={HeroImg} alt="logo-img" className="home__hero__img" /> */}
           </div>
         </section>
       </header>
@@ -80,7 +379,7 @@ export default function Home() {
             <span>Nexvio</span>
           </div>
           <div className="home__brands__container">
-            <Image src={cloudova} alt="kuch b nhi" width={48n} height={48} />
+            <Image src={cloudova} alt="kuch b nhi" width={48} height={48} />
             <span>Cloudova</span>
           </div>
           <div className="home__brands__container">

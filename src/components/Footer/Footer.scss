@@ -53,3 +53,85 @@
     padding-bottom: 24px;
   }
 }
+
+// Responsive styles for Footer component
+@media (max-width: 1024px) {
+  .footer-main {
+    &__upper {
+      gap: 100px;
+
+      &__right {
+        &__list {
+          gap: 40px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-main {
+    gap: 40px;
+
+    &__upper {
+      flex-direction: column;
+      gap: 40px;
+      text-align: center;
+
+      &__left {
+        text-align: center;
+        gap: 24px;
+      }
+
+      &__right {
+        &__list {
+          flex-direction: row;
+          justify-content: center;
+          gap: 30px;
+
+          & > ul {
+            gap: 16px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-main {
+    gap: 30px;
+
+    &__upper {
+      padding-block: 40px;
+      gap: 30px;
+
+      &__left {
+        gap: 20px;
+
+        &__h1 {
+          font-size: 24px;
+        }
+      }
+
+      &__right {
+        &__list {
+          gap: 20px;
+
+          & > ul {
+            gap: 12px;
+
+            & > li {
+              gap: 8px;
+              font-size: 14px;
+            }
+          }
+        }
+      }
+    }
+
+    &__lower {
+      padding-bottom: 16px;
+    }
+  }
+}

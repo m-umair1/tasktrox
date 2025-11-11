@@ -4,7 +4,7 @@
   font-family: var(--font-haffer);
 }
 
-body{
+body {
   font-family: var(--font-haffer);
   font-size: 16px;
   font-style: normal;
@@ -12,28 +12,46 @@ body{
   line-height: 150%; /* 24px */
 }
 
-.padding{
-  padding-inline: 100px ;
+.padding {
+  padding-inline: 100px;
 }
 
-.boxed{
+@media (max-width: 1024px) {
+  .padding {
+    padding-inline: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .padding {
+    padding-inline: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .padding {
+    padding-inline: 15px;
+  }
+}
+
+.boxed {
   margin: 0 auto;
   max-width: 1240px;
 }
 
-.heading-xxl{
+.heading-xxl {
   color: #000;
   text-align: center;
   font-family: var(--font-haffer);
   font-size: 76px;
   font-style: normal;
-  font-weight: 500; 
+  font-weight: 500;
   line-height: 120%; /* 91.2px */
   text-transform: capitalize;
 }
 
-.heading-xl{
-  color: #FFF;
+.heading-xl {
+  color: #fff;
   text-align: center;
   font-family: var(--font-haffer);
   font-size: 56px;
@@ -43,7 +61,7 @@ body{
   text-transform: capitalize;
 }
 
-.heading-l{
+.heading-l {
   color: #000;
   font-family: var(--font-haffer);
   font-size: 48px;
@@ -53,8 +71,8 @@ body{
   text-transform: capitalize;
 }
 
-.heading-m{
-  color: var(--gray-800, #1F2937);
+.heading-m {
+  color: var(--gray-800, #1f2937);
   font-family: var(--font-haffer);
   font-size: 32px;
   font-style: normal;
@@ -62,7 +80,7 @@ body{
   line-height: 150%; /* 48px */
 }
 
-.heading-s{
+.heading-s {
   color: #000;
   font-family: var(--font-haffer);
   font-size: 24px;
@@ -72,7 +90,7 @@ body{
   text-transform: capitalize;
 }
 
-.heading-xs{
+.heading-xs {
   color: #000;
   font-family: var(--font-haffer);
   font-size: 20px;
@@ -81,8 +99,8 @@ body{
   line-height: normal;
 }
 
-.text-l{
-  color: rgba(68, 69, 78, 0.70);
+.text-l {
+  color: rgba(68, 69, 78, 0.7);
   text-align: center;
   font-family: var(--font-haffer);
   font-size: 20px;
@@ -91,7 +109,7 @@ body{
   line-height: 150%; /* 30px */
 }
 
-.text-m{
+.text-m {
   font-family: var(--font-haffer);
   font-size: 16px;
   font-style: normal;
@@ -99,8 +117,8 @@ body{
   line-height: 150%; /* 24px */
 }
 
-.text-s{
-  color: #FFF;
+.text-s {
+  color: #fff;
   font-family: var(--font-haffer);
   font-size: 14px;
   font-style: normal;
@@ -109,36 +127,39 @@ body{
   text-transform: capitalize;
 }
 
-.button-fill{
-
-      display: flex;
-      padding: 10px 24px;
-      justify-content: center;
-      align-items: center;
-      gap: 6px;
-      border-radius: 7px;
-      border: 1px solid #FFF;
-      background: linear-gradient(180deg, #262730 80.19%, rgba(56, 57, 66, 0.70) 100%);
-      box-shadow: 0 3px 0 0 rgba(255, 255, 255, 0.20) inset;
-      color: #FFF;
-      font-family: var(--font-haffer);
-      font-size: 14px;
-      font-style: normal;
-      font-weight: 400;
-      line-height: 22px; /* 157.143% */
-      text-transform: capitalize;
-      cursor: pointer;
-}
-
-.button-outline{
+.button-fill {
   display: flex;
   padding: 10px 24px;
   justify-content: center;
   align-items: center;
   gap: 6px;
   border-radius: 7px;
-  background: #FFF;
-  box-shadow: 0 -0.5px 1px 0 rgba(0, 0, 0, 0.15), 0 1px 1px 0 rgba(0, 0, 0, 0.30);
+  border: 1px solid #fff;
+  background: linear-gradient(
+    180deg,
+    #262730 80.19%,
+    rgba(56, 57, 66, 0.7) 100%
+  );
+  box-shadow: 0 3px 0 0 rgba(255, 255, 255, 0.2) inset;
+  color: #fff;
+  font-family: var(--font-haffer);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px; /* 157.143% */
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.button-outline {
+  display: flex;
+  padding: 10px 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: 0 -0.5px 1px 0 rgba(0, 0, 0, 0.15), 0 1px 1px 0 rgba(0, 0, 0, 0.3);
   color: var(--Text-Colors, #262730);
   font-family: var(--font-haffer);
   font-size: 14px;
@@ -147,11 +168,10 @@ body{
   line-height: 22px; /* 157.143% */
   text-transform: capitalize;
   cursor: pointer;
-
 }
 
-.hr{
+.hr {
   height: 1px;
-  background: #E5E7EB;
+  background: #e5e7eb;
   width: 100%;
 }

@@ -182,9 +182,8 @@
 
     &__grid {
       display: grid;
-      // grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       grid-template-columns: repeat(3, 1fr);
-      gap: 32px;
+      gap: 24px;
       width: 100%;
     }
   }
@@ -223,6 +222,400 @@
       justify-content: space-between;
       align-items: center;
       text-align: center;
+    }
+  }
+}
+
+// Media Queries for Responsiveness
+
+// Large screens (1024px and below)
+@media (max-width: 1024px) {
+  .home {
+    &__hero {
+      padding-top: 70px;
+      padding-bottom: 30px;
+
+      &__content {
+        &__heading {
+          font-size: 60px;
+          line-height: 110%;
+        }
+
+        &__text {
+          font-size: 18px;
+        }
+      }
+    }
+
+    &__brands {
+      padding-block: 40px;
+
+      & > .boxed {
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+    }
+
+    &__whyus {
+      padding-block: 100px;
+
+      &__content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+
+        &__text {
+          text-align: center;
+        }
+      }
+
+      &__cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+      }
+    }
+
+    &__mockup {
+      padding-block: 100px;
+
+      &__img img {
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    &__pricing {
+      padding-block: 100px;
+
+      &__cards {
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+      }
+    }
+
+    &__testimonials {
+      padding-block: 100px;
+
+      &__top {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+      }
+
+      &__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+    }
+
+    &__connect {
+      padding-block: 100px;
+
+      &__content {
+        padding: 60px 40px;
+      }
+    }
+  }
+}
+
+// Medium screens (768px and below)
+@media (max-width: 768px) {
+  .home {
+    &__hero {
+      padding-top: 50px;
+      padding-bottom: 20px;
+
+      &__content {
+        &__heading {
+          font-size: 48px;
+          line-height: 100%;
+        }
+
+        &__text {
+          font-size: 16px;
+        }
+
+        &__cta {
+          flex-direction: column;
+          gap: 12px;
+        }
+      }
+    }
+
+    &__brands {
+      padding-block: 30px;
+      display: none;
+
+      & > .boxed {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+      }
+
+      &__container {
+        justify-content: center;
+        min-width: 120px;
+      }
+    }
+
+    &__whyus {
+      padding-block: 60px;
+
+      &__content {
+        &__heading {
+          font-size: 36px;
+        }
+
+        &__text {
+          font-size: 16px;
+        }
+      }
+
+      &__cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        max-width: 320px;
+        margin: 0 auto;
+      }
+    }
+
+    &__mockup {
+      padding-block: 80px;
+      gap: 40px;
+
+      &__content {
+        &__heading {
+          font-size: 36px;
+        }
+
+        & > p {
+          font-size: 16px;
+        }
+      }
+    }
+
+    &__pricing {
+      padding-block: 80px;
+
+      &__content {
+        &__heading {
+          font-size: 36px;
+        }
+
+        & > p {
+          font-size: 16px;
+        }
+      }
+
+      &__cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        max-width: 320px;
+        margin: 0 auto;
+      }
+    }
+
+    &__testimonials {
+      padding-block: 60px;
+
+      &__top {
+        &__heading {
+          font-size: 36px;
+        }
+
+        &__text {
+          font-size: 16px;
+        }
+      }
+
+      &__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        max-width: 320px;
+        margin: 0 auto;
+      }
+    }
+
+    &__connect {
+      padding-block: 80px;
+
+      &__content {
+        padding: 40px 20px;
+
+        h1 {
+          font-size: 36px;
+        }
+
+        p {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+}
+
+// Small screens (480px and below)
+@media (max-width: 425px) {
+  .home {
+    &__hero {
+      padding-top: 40px;
+      padding-bottom: 15px;
+
+      &__content {
+        &__tagline {
+          font-size: 14px;
+          padding: 4px 8px;
+        }
+
+        &__heading {
+          font-size: 32px;
+          line-height: 95%;
+        }
+
+        &__text {
+          font-size: 14px;
+          br {
+            display: none;
+          }
+        }
+
+        &__cta {
+          display: flex;
+          width: 100%;
+          justify-content: center;
+
+          a {
+            width: fit-content;
+            justify-content: center;
+          }
+        }
+
+        &__img {
+          display: none;
+        }
+      }
+    }
+
+    &__brands {
+      padding-block: 20px;
+
+      & > .boxed {
+        gap: 10px;
+      }
+
+      &__container span {
+        font-size: 18px;
+      }
+    }
+
+    &__whyus {
+      padding-block: 60px;
+
+      &__content {
+        padding-bottom: 40px;
+
+        &__heading {
+          font-size: 28px;
+        }
+
+        &__text {
+          font-size: 14px;
+          br {
+            display: none;
+          }
+        }
+      }
+
+      &__cards {
+        gap: 15px;
+      }
+    }
+
+    &__mockup {
+      padding-block: 60px;
+      gap: 30px;
+
+      &__content {
+        &__heading {
+          font-size: 28px;
+        }
+
+        & > p {
+          font-size: 14px;
+          br {
+            display: none;
+          }
+        }
+      }
+    }
+
+    &__pricing {
+      padding-block: 60px;
+
+      &__content {
+        &__heading {
+          font-size: 28px;
+        }
+
+        & > p {
+          font-size: 14px;
+          br {
+            display: none;
+          }
+        }
+      }
+
+      &__cards {
+        gap: 10px;
+      }
+    }
+
+    &__testimonials {
+      padding-block: 60px;
+
+      &__top {
+        &__heading {
+          font-size: 28px;
+        }
+
+        &__text {
+          font-size: 14px;
+          br {
+            display: none;
+          }
+        }
+      }
+
+      &__grid {
+        gap: 15px;
+      }
+    }
+
+    &__connect {
+      padding-block: 60px;
+
+      &__content {
+        padding: 30px 15px;
+
+        h1 {
+          font-size: 28px;
+        }
+
+        p {
+          font-size: 14px;
+          br {
+            display: none;
+          }
+        }
+
+        a {
+          width: 100%;
+          justify-content: center;
+        }
+      }
     }
   }
 }
